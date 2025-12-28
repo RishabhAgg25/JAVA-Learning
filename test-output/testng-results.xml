@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-25T14:39:31 IST" name="Default suite" finished-at="2025-10-25T14:39:57 IST" duration-ms="25772">
+    <groups>
+    </groups>
+    <test started-at="2025-10-25T14:39:31 IST" name="Default test" finished-at="2025-10-25T14:39:57 IST" duration-ms="25772">
+      <class name="TestNg.DataProviderByDynamicArrayOfExcel">
+        <test-method is-config="true" signature="PreRequisites()[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:32 IST" name="PreRequisites" finished-at="2025-10-25T14:39:36 IST" duration-ms="4031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PreRequisites -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:36 IST" name="login" data-provider="credentials" finished-at="2025-10-25T14:39:39 IST" duration-ms="2668" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishabh.01@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass01]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="PreRequisites()[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:39 IST" name="PreRequisites" finished-at="2025-10-25T14:39:41 IST" duration-ms="1892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PreRequisites -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:41 IST" name="login" data-provider="credentials" finished-at="2025-10-25T14:39:43 IST" duration-ms="2467" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishabh.02@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass02]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="PreRequisites()[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:43 IST" name="PreRequisites" finished-at="2025-10-25T14:39:45 IST" duration-ms="1895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PreRequisites -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:45 IST" name="login" data-provider="credentials" finished-at="2025-10-25T14:39:48 IST" duration-ms="2786" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishabh.03@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass03]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="PreRequisites()[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:48 IST" name="PreRequisites" finished-at="2025-10-25T14:39:50 IST" duration-ms="1894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PreRequisites -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:50 IST" name="login" data-provider="credentials" finished-at="2025-10-25T14:39:52 IST" duration-ms="2590" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishabh.04@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass04]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="PreRequisites()[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:52 IST" name="PreRequisites" finished-at="2025-10-25T14:39:54 IST" duration-ms="1907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PreRequisites -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:TestNg.DataProviderByDynamicArrayOfExcel@1afd44cb]" started-at="2025-10-25T14:39:54 IST" name="login" data-provider="credentials" finished-at="2025-10-25T14:39:57 IST" duration-ms="2777" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rishabh.05@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pass05]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- TestNg.DataProviderByDynamicArrayOfExcel -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
